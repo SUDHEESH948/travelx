@@ -1,0 +1,451 @@
+﻿.root {
+  --ink: #093650;
+  --paper: #faf6ec;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  background: var(--ink);
+  text-align: center;
+}
+.root h2 {
+  font: 500 clamp(46px, min(7vw, 10svh), 110px)/1 var(--serif);
+  letter-spacing: -0.05em;
+  margin: 14px 0 0;
+}
+.root p {
+  margin: 14px 0 0;
+}
+.root :focus-visible {
+  outline: 3px solid #ec9f42;
+  outline-offset: 3px;
+}
+.skip {
+  position: fixed;
+  top: -100px;
+  left: 20px;
+  background: white;
+  color: var(--ink);
+  padding: 16px;
+  z-index: 100;
+}
+.skip:focus {
+  top: 12px;
+}
+.label,
+.stats,
+.quote cite {
+  text-transform: uppercase;
+  font: 600 11px/1.5 Arial;
+  letter-spacing: 0.18em;
+}
+.about,
+.booking {
+  position: relative;
+  overflow: hidden;
+  height: 100svh;
+}
+.water,
+.lake,
+.copy,
+.notes,
+.lid,
+.lid:before,
+.lid:after {
+  position: absolute;
+  inset: 0;
+  background: center/cover;
+}
+.about {
+  background: #072d44;
+}
+.water {
+  background-image: url(/lagoon.webp);
+}
+.lake {
+  overflow: hidden;
+}
+.lake:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #032437db, transparent 48%, #022334df),
+    linear-gradient(transparent, #06253580);
+}
+.copy,
+.notes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6vw;
+}
+.info {
+  width: 34%;
+  max-width: 500px;
+  text-align: left;
+  text-shadow: 0 2px 10px #001422;
+}
+.info h3 {
+  font: italic 500 clamp(35px, 4vw, 80px)/1 var(--serif);
+  margin: 0;
+}
+.info p {
+  font-size: clamp(15px, 1.22vw, 21px);
+  text-wrap: pretty;
+}
+.stats {
+  display: flex;
+  gap: 1.8vw;
+  border-top: 1px solid #ffffff80;
+  margin-top: 22px;
+  padding-top: 16px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+.count {
+  display: block;
+  font: 500 48px/1 var(--serif);
+  margin-bottom: 6px;
+}
+.notes {
+  background: #062d41ba;
+  flex-direction: column;
+  justify-content: center;
+}
+.stories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2vw;
+  margin-top: 5svh;
+  max-width: 1160px;
+}
+.quote {
+  background: var(--paper);
+  color: var(--ink);
+  overflow: hidden;
+  border-radius: 12px;
+  text-align: left;
+  margin: 0;
+}
+.quote > div {
+  background: center 40% / cover;
+  height: 26svh;
+}
+.quote p {
+  padding: 1.6vw;
+  margin: 0;
+  font: 500 clamp(19px, 1.6vw, 28px)/1.22 var(--serif);
+}
+.quote cite {
+  display: block;
+  margin-top: 16px;
+  font-size: 10px;
+}
+.booking {
+  color: var(--ink);
+  background: radial-gradient(ellipse at 50% 55%, #fffdf5, #d9e9ec);
+  padding-top: 7svh;
+}
+.box {
+  position: absolute;
+  inset: 8% 0 0;
+  margin: auto;
+  width: min(48vw, 52svh);
+  height: min(38.81vw, 42.04svh);
+  aspect-ratio: 585/473;
+  background: url(/case.webp) center/contain no-repeat;
+  perspective: 1500px;
+  transform: rotate(-6deg);
+  filter: drop-shadow(0 20px 16px #40220c38);
+}
+.item {
+  position: absolute;
+  filter: drop-shadow(0 4px 4px #38211155);
+}
+.item:nth-child(1) {
+  background: url(/passport.webp) center/contain no-repeat;
+  inset: 14% 55% 36% 12%;
+  rotate: -8deg;
+}
+.item:nth-child(2) {
+  background: url(/camera.webp) center/contain no-repeat;
+  inset: 15% 10% 42% 48%;
+  rotate: 9deg;
+}
+.item:nth-child(3) {
+  background: url(/0.webp) center/cover;
+  inset: 49% 19% 19% 38%;
+  border: 6px solid white;
+  rotate: 7deg;
+}
+.lid {
+  bottom: 12%;
+  transform-origin: top;
+  transform-style: preserve-3d;
+}
+.lid:before,
+.lid:after {
+  content: "";
+  backface-visibility: hidden;
+  background: url(/lid.webp) center/100% 100% no-repeat;
+}
+.lid:after {
+  transform: rotateX(180deg);
+  background: url(/case.webp) top/100% 114% no-repeat;
+  border-radius: 10%;
+}
+.pass {
+  position: absolute;
+  inset: 8% 0 0;
+  margin: auto;
+  height: fit-content;
+  background: #fffefa;
+  width: min(660px, 90%);
+  box-shadow: 0 16px 65px #12394e2e;
+  border-radius: 16px;
+  overflow: hidden;
+  text-align: left;
+}
+.stub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 6%;
+  background: var(--ink);
+  color: white;
+  border-bottom: 2px dashed #bfd2d8;
+}
+.code {
+  width: 23%;
+  height: 34px;
+  background: repeating-linear-gradient(
+    90deg,
+    white 0 1px,
+    transparent 1px 4px,
+    white 4px 7px,
+    transparent 7px 9px,
+    white 9px 11px,
+    transparent 11px 16px
+  );
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 24px 6% 14px;
+}
+.fields label {
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 0;
+}
+.fields input,
+.fields select,
+.fields button {
+  display: block;
+  border: 1px solid #bccdd3;
+  background: white;
+  color: var(--ink);
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  border-radius: 7px;
+  padding: 0 10px;
+  font: 16px Arial;
+  margin-top: 6px;
+}
+.fields button {
+  background: var(--ink);
+  color: white;
+  border: none;
+  border-radius: 40px;
+  font-size: 15px;
+}
+.fields button:last-child {
+  background: #176453;
+}
+.fields button:hover {
+  filter: brightness(1.25);
+}
+.hint {
+  text-align: center;
+  font: 12px/1.5 Arial;
+  padding: 0 6% 18px;
+}
+.details {
+  position: absolute;
+  bottom: 5%;
+  width: 100%;
+  line-height: 1.9;
+}
+.details a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 799px) {
+  .copy {
+    flex-direction: column;
+    justify-content: center;
+    gap: 6svh;
+    background: #01263766;
+  }
+  .info {
+    width: 100%;
+  }
+  .info p {
+    font-size: 15px;
+  }
+  .stats {
+    justify-content: space-between;
+  }
+  .notes {
+    padding: 4vw;
+  }
+  .stories {
+    grid-template-columns: auto;
+    gap: 12px;
+    margin-top: 3svh;
+  }
+  .quote {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+  }
+  .quote > div {
+    height: auto;
+  }
+  .quote p {
+    font-size: clamp(17px, 2.3svh, 23px);
+    padding: 14px;
+  }
+  .quote cite {
+    margin-top: 6px;
+  }
+  .box {
+    width: min(82vw, 52svh);
+    height: min(66.3vw, 42.04svh);
+  }
+  .fields {
+    gap: 12px;
+    padding: 18px 4% 12px;
+  }
+  .fields button {
+    font-size: 13px;
+    padding: 0 3px;
+  }
+  .stub {
+    padding: 15px 5%;
+  }
+  .label {
+    font-size: 10px;
+  }
+  .details {
+    font-size: 13px;
+    bottom: 4%;
+  }
+  .booking {
+    padding-top: 5svh;
+  }
+  .pass {
+    top: 4%;
+    width: 94%;
+  }
+}
+@media (prefers-reduced-motion: reduce),
+  (max-height: 639px),
+  (max-width: 349px) {
+  .about {
+    height: auto;
+  }
+  .about {
+    padding: 0;
+  }
+  .copy,
+  .notes {
+    position: relative;
+    inset: auto;
+    translate: none;
+    margin: auto;
+  }
+  .copy,
+  .notes {
+    padding: 56px 6vw;
+    background: #022434ab;
+  }
+  .quote > div {
+    min-height: 110px;
+  }
+}
+@media (prefers-reduced-motion: reduce),
+  (min-width: 800px) and (max-height: 639px) {
+  .booking {
+    height: auto;
+    padding: 52px 0;
+  }
+  .details,
+  .pass,
+  .box {
+    position: relative;
+    inset: auto;
+    margin: auto;
+  }
+  .box {
+    width: min(280px, 70vw);
+    height: auto;
+    margin: 34px auto;
+  }
+  .details {
+    margin: 30px auto 0;
+  }
+}
+@media (max-width: 349px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+  .details a {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (min-height: 640px),
+  (prefers-reduced-motion: no-preference) and (max-width: 799px) {
+  .pass {
+    width: min(610px, 84svh, 88vw);
+  }
+  .details {
+    bottom: 2%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 98%;
+    padding: 6px 18px;
+    border-radius: 14px;
+    background: #f6faf8f5;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 799px) {
+  .booking {
+    min-height: 540px;
+  }
+  .box {
+    width: min(82vw, max(280px, 52svh));
+    height: min(66.3vw, max(226px, 42svh));
+  }
+  .pass {
+    width: min(94vw, 540px);
+  }
+  .details {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 349px) {
+  .fields {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 8px;
+  }
+  .fields button {font-size: 11px;}
+  .fields input,.fields select {padding-inline: 3px;}
+  .details a {display:inline;}
+  .details {font-size: 10px;}
+  .stub {padding-block:10px;}
+  .hint {font-size:11px;}
+}
+
