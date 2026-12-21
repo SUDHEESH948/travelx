@@ -5,7 +5,7 @@ import c from "./Backwater.module.css";
 
 export const experiences = [
   [
-    "Traditional Marriage",
+    "Intimate Wedding",
     "propertu/WhatsApp Image 2026-12-18 at 12.02.25 PM.jpeg",
     "Traditional Marriage",
   ],
@@ -20,7 +20,7 @@ export const experiences = [
     "Photography Location",
   ],
   [
-    "Nikah & Reception",
+    "Intimate Wedding",
     "propertu/WhatsApp Image 2026-12-18 at 12.02.28 PM (1).jpeg",
     "Traditional Marriage",
   ],
@@ -61,7 +61,7 @@ export function Backwater({
         <div className={c.list}>
           {experiences.map(([name, photo, destination]) => (
             <button
-              key={name}
+              key={photo}
               type="button"
               className={c.choice}
               onClick={() => choose(name, destination)}

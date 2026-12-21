@@ -48,10 +48,10 @@ const trips = [
     "WhatsApp Image 2026-12-18 at 12.02.28 PM.jpeg",
   ],
   [
-    "Nikah & Celebrations",
+    "Intimate Wedding",
     "Evening Venue",
     "Mayyil",
-    "Celebrate intimate Nikah ceremonies, engagements, and family gatherings under illuminated palms and curated stage backdrops.",
+    "Celebrate intimate weddings, engagements, and family gatherings under illuminated palms and curated stage backdrops.",
     "WhatsApp Image 2026-12-18 at 12.02.27 PM (1).jpeg",
   ],
 ];
@@ -220,7 +220,7 @@ export default function Home() {
         </div>
         {trips.map(([name, theme, time, , photo], i) => (
           <button
-            key={name}
+            key={photo}
             className={"card c" + i}
             aria-label={"View " + name}
             onClick={() => {
